@@ -319,8 +319,11 @@ td.hl,th.hl{background:color-mix(in srgb,var(--accent) 9%,transparent)}
 .list li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.65;color:var(--fg2)}
 .list li::before{content:"";width:6px;height:6px;margin-top:9px;border-radius:1px;background:var(--accent-ink)}
 .list--x li::before{background:none;border:1px solid var(--hazard)}
-.docs .doc{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:12px 0;border-top:1px solid var(--line);color:var(--fg);font-size:14px;cursor:default}
+.docs .doc{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:12px 0;border-top:1px solid var(--line);color:var(--fg);font-size:14px;text-decoration:none}
 .docs .doc span:last-child{font-family:var(--font-mono);font-size:11px;color:var(--fg3);white-space:nowrap}
+.docs a.doc span:last-child{color:var(--accent-ink)}.docs a.doc:hover span:first-child{text-decoration:underline;text-underline-offset:3px}.docs a.doc:hover span:last-child{color:var(--fg)}
+.docs a.doc:focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px;border-radius:2px}
+.docs .doc__px{display:block;margin-top:3px;font-size:12px;line-height:1.5;color:var(--fg3)}
 .foot{border-top:1px solid var(--line);padding-block:40px 64px}
 .foot .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:28px 48px}
 .foot h3{font-size:15px;margin-bottom:6px}.foot p{font-size:13px;line-height:1.7;color:var(--fg2)}
