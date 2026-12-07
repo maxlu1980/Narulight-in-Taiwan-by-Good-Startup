@@ -587,6 +587,18 @@ html.nk-full{overflow:hidden}
 .lbl--tag{font-weight:600;font-size:12.5px;padding:3px 10px;border-radius:999px}
 .vs3-on .vsd{display:none}
 @media (max-width:760px){.vs3{padding:12px}.vs3__stage{aspect-ratio:4/3.6}.vs3__cap{grid-template-columns:1fr}}
+
+
+.vtabs{display:flex;flex-direction:column;gap:16px}
+.vtabs .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.vtabs .tabs::-webkit-scrollbar{display:none}
+.vtabs .tab{white-space:nowrap;flex:none}
+.vtabs .tabp{margin:0}.vtabs .tabp[hidden]{display:none}
+.vtabs .tabp:focus-visible{outline:2px solid var(--accent-ink);outline-offset:4px}
+.find__more{display:none;align-self:center;margin-top:16px;min-height:44px}
+@media (max-width:600px){.find__grid:not(.is-all) .fcard:nth-child(n+7){display:none}.find__more{display:inline-flex}}
+@media (max-width:600px){.fold:not(.is-all)>:nth-child(n+4){display:none}}
+.fold__more{display:none}@media (max-width:600px){.fold__more{display:inline-flex}}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 </head>
 <body>
