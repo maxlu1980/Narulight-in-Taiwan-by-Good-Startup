@@ -7,7 +7,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="format-detection" content="telephone=no">
 <link rel="icon" href="data:,">
-<title>Narulight in Taiwan by Good Startup</title>
+<title>Narulight ナルライト注入用 in Taiwan by Good Startup</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
 <style>
 
@@ -84,6 +84,9 @@ html[lang="en"] body{line-height:1.6}
 .head .wrap{display:flex;align-items:center;gap:12px 20px;min-height:var(--head);flex-wrap:wrap;padding-block:8px}
 .brand{display:flex;flex-direction:column;gap:0;text-decoration:none;color:var(--fg);flex:none;line-height:1.15}
 .brand b{font-family:var(--font-display);font-weight:600;font-size:19px;letter-spacing:.01em}
+.brand b{display:flex;align-items:baseline;gap:.4em;white-space:nowrap}
+.brand__ja{font-family:'Zen Kaku Gothic New','Noto Sans JP',var(--font-body);font-style:normal;font-weight:700;font-size:.74em;letter-spacing:.03em;color:var(--fg2)}   
+@media (max-width:340px){.brand b{gap:.3em}.brand__ja{font-size:.62em;letter-spacing:-.01em}}
 .brand span{font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--fg3)}
 .brand__dev{display:block;margin-top:2px;font-family:var(--font-body);font-size:10.5px;line-height:1.3;letter-spacing:.02em;color:var(--fg2);max-width:min(60vw,360px)}   
 .nav{display:flex;gap:2px 16px;margin-right:auto;overflow-x:auto;scrollbar-width:none;min-width:0}
@@ -604,7 +607,7 @@ html.nk-full{overflow:hidden}
 <body>
 <header class="head">
   <div class="wrap">
-    <a class="brand" href="#top"><b>Narulight</b><span>in Taiwan · by Good Startup</span><small class="brand__dev" data-i="dev_by">系統開發製作：好時新創有限公司</small></a>
+    <a class="brand" href="#top"><b>Narulight<i class="brand__ja" lang="ja">ナルライト注入用</i></b><span>in Taiwan · by Good Startup</span><small class="brand__dev" data-i="dev_by">系統開發製作：好時新創有限公司</small></a>
     <nav class="chnav" id="nav" aria-label="Chapters"></nav>
     <div class="head__tools">
       <div class="seg" role="group" aria-label="Language">
