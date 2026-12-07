@@ -599,8 +599,8 @@ html.nk-full{overflow:hidden}
 .vtabs .tabp:focus-visible{outline:2px solid var(--accent-ink);outline-offset:4px}
 .find__more{display:none;align-self:center;margin-top:16px;min-height:44px}
 @media (max-width:600px){.find__grid:not(.is-all) .fcard:nth-child(n+7){display:none}.find__more{display:inline-flex}}
-@media (max-width:600px){.fold:not(.is-all)>:nth-child(n+4){display:none}}
-.fold__more{display:none}@media (max-width:600px){.fold__more{display:inline-flex}}
+@media (max-width:600px){.fold:not(.is-all)>:nth-child(n+4):not([data-on="1"]){display:none}.foldv:not(.is-all){display:none}}
+.fold__more,.foldv__more{display:none}@media (max-width:600px){.fold__more,.foldv__more{display:inline-flex}.foldv__more{margin:4px 0 12px}}.fold__more[hidden]{display:none!important}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 
