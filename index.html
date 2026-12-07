@@ -602,6 +602,20 @@ html.nk-full{overflow:hidden}
 @media (max-width:600px){.fold:not(.is-all)>:nth-child(n+4){display:none}}
 .fold__more{display:none}@media (max-width:600px){.fold__more{display:inline-flex}}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+
+.sec p,.sec li,.sec dd,.wrap>p.note{max-width:60em}
+@media (min-width:1680px){:root{--max:1480px}.sec p,.sec li,.sec dd{max-width:48em}}
+@media (min-width:2200px){
+  :root{--max:min(2120px,88vw)}
+  .sec:not(.sec--find)>.wrap:has(>.sec__head){display:grid;grid-template-columns:minmax(360px,25%) minmax(0,1fr);column-gap:clamp(40px,3vw,80px);row-gap:0;align-items:start}
+  .sec:not(.sec--find)>.wrap:has(>.sec__head)>.sec__head{grid-column:1;grid-row:1 / span 30;position:sticky;top:calc(var(--head) + 28px)}
+  .sec:not(.sec--find)>.wrap:has(>.sec__head)>:not(.sec__head){grid-column:2;min-width:0}
+  .sec:not(.sec--find)>.wrap:has(>.sec__head)>:not(.sec__head)~:not(.sec__head){margin-top:36px}
+  .stage:not(.stage--hero){max-height:min(70vh,900px)}.method .stage{max-height:min(74vh,960px)}.vs3__stage{max-height:min(70vh,900px)}
+}
+@media (min-width:3000px){:root{--max:min(2960px,86vw)}.sec:not(.sec--find)>.wrap:has(>.sec__head){grid-template-columns:minmax(420px,22%) minmax(0,1fr)}}
+@media (min-width:4200px){:root{--max:min(3600px,74vw)}}
 </style>
 </head>
 <body>
