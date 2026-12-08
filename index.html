@@ -601,6 +601,16 @@ html.nk-full{overflow:hidden}
 @media (max-width:600px){.find__grid:not(.is-all) .fcard:nth-child(n+7){display:none}.find__more{display:inline-flex}}
 @media (max-width:600px){.fold:not(.is-all)>:nth-child(n+4):not([data-on="1"]){display:none}.foldv:not(.is-all){display:none}}
 .fold__more,.foldv__more{display:none}@media (max-width:600px){.fold__more,.foldv__more{display:inline-flex}.foldv__more{margin:4px 0 12px}}.fold__more[hidden]{display:none!important}
+
+.vsdots{display:none}
+@media (max-width:600px){.vpos__t,.vs>.grid.g2{display:flex;gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none}
+.vpos__t::-webkit-scrollbar,.vs>.grid.g2::-webkit-scrollbar{display:none}
+.vpos__t{margin:0 -20px;padding:0 20px 2px;scroll-padding:0 20px}.vpos__t>div{flex:0 0 76%;scroll-snap-align:start}
+.vs>.grid.g2{margin:0 -16px;padding:0 16px 2px;scroll-padding:0 16px;align-items:stretch}.vs>.grid.g2>.vsc{flex:0 0 86%;scroll-snap-align:start}
+.vpos__t:focus-visible,.vs>.grid.g2:focus-visible{outline:2px solid var(--accent-ink);outline-offset:2px}
+.vsdots{display:flex;justify-content:center;gap:8px;margin:2px 0 0}.vsdots i{width:6px;height:6px;border-radius:3px;background:var(--line2);transition:width .2s,background .2s}.vsdots i.on{width:18px;background:var(--fg2,var(--fg))}
+.vs>.vsdots{margin:-8px 0 4px}}
+@media (max-width:600px) and (prefers-reduced-motion:reduce){.vsdots i{transition:none}}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 
