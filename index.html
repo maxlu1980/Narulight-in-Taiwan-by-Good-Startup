@@ -612,6 +612,11 @@ html.nk-full{overflow:hidden}
 .vsdots{display:flex;justify-content:center;gap:8px;margin:2px 0 0}.vsdots i{width:6px;height:6px;border-radius:3px;background:var(--line2);transition:width .2s,background .2s}.vsdots i.on{width:18px;background:var(--fg2,var(--fg))}
 .vs>.vsdots{margin:-8px 0 4px}}
 @media (max-width:600px) and (prefers-reduced-motion:reduce){.vsdots i{transition:none}}
+
+@media (max-width:600px){.vst{min-width:0;width:max-content}.vst td{min-width:0;width:206px}
+.vst tbody th,.vst thead th:first-child{position:sticky;left:0;z-index:1;background:var(--surface);box-shadow:inset -1px 0 0 var(--line)}
+.vst tbody th{min-width:0;width:96px;max-width:96px;padding-right:10px;overflow-wrap:anywhere}
+.vsf{min-width:0}.vsf tbody th{min-width:0;white-space:normal}.vsf th,.vsf td{padding:10px 10px}}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 
