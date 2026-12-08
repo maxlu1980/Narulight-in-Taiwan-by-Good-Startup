@@ -342,6 +342,7 @@ td.hl,th.hl{background:color-mix(in srgb,var(--accent) 9%,transparent)}
 .foot__legal ul{margin:0;padding-left:1.2em;display:grid;gap:6px;font-size:13px;line-height:1.7;color:var(--fg2)}.foot__legal li::marker{color:var(--fg3)}
 .foot__legal a,.credit3d a{color:inherit;text-decoration:underline;text-underline-offset:2px}.foot__legal b{color:var(--fg);font-weight:600}
 .foot .foot__c{margin-top:14px;font-size:13px;color:var(--fg)}
+.foot__url{display:inline-block;padding:6px 0;color:var(--fg);text-decoration:underline;text-underline-offset:3px}
 .credit3d{position:absolute;right:max(12px,env(safe-area-inset-right,0px));bottom:54px;z-index:4;max-width:calc(100% - min(404px,38vw) - 44px);margin:0;padding:3px 8px;border-radius:6px;font-size:11px;line-height:1.45;color:var(--fg2);background:color-mix(in srgb,var(--bg) 80%,transparent);text-align:right}
 @media (max-width:760px){.credit3d{left:max(12px,env(safe-area-inset-left,0px));right:76px;max-width:none;text-align:left;font-size:10px}.has-card .credit3d{bottom:calc(48px + var(--cardH,64px) + 6px)}}
 .sel{user-select:all;font-family:var(--font-mono);font-size:13px}
@@ -893,6 +894,7 @@ html.nk-full{overflow:hidden}
 <footer class="foot">
   <div class="wrap">
     <div><h3 class="h3" data-i="f_dealer_h"></h3><p data-ih="f_dealer_p"></p><p style="margin-top:8px"><span class="sel">info@good-startup.com</span></p></div>
+    <div><h3 class="h3" data-i="f_partner_h"></h3><p data-ih="f_partner_p"></p><p style="margin-top:8px"><a class="sel foot__url" href="https://coatrunway.media/" target="_blank" rel="noopener noreferrer">https://coatrunway.media/</a><br><span class="sel">Vip@coatrunway.media</span></p></div>
     <div><h3 class="h3" data-i="f_maker_h"></h3><p data-ih="f_maker_p"></p></div>
     <div><h3 class="h3" data-i="f_src_h"></h3><p data-i="f_src_p"></p></div>
     <div class="foot__legal" id="copyright"><h3 class="h3" data-i="f_copy_h"></h3><ul data-ih="f_copy_list"></ul><p class="foot__c" data-i="f_copy_c"></p></div>
